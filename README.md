@@ -41,12 +41,6 @@ print('Intercept:', regr.intercept_)
 input_data = pd.DataFrame({'Weight': [3300], 'Volume': [1300]})
 predictedCO2 = regr.predict(input_data)
 print('Predicted CO2 for the corresponding weight and volume:', predictedCO2)
-
-
-
-
-
-
 ```
 ## Output:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5869444-2408-47de-818a-36a128601601" />
